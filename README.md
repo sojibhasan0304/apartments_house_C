@@ -1,6 +1,6 @@
 # STL Shape Generator (C Project)
+![Screenshot]<img width="981" height="492" alt="Screenshot 2025-06-15 175910" src="https://github.com/user-attachments/assets/a40f3028-2536-450f-8a1f-4ea761aae2a6" />
 
-![Screenshot](Screenshot 2025-06-15 175910.png)
 
 
 This project generates a 3D **STL file** using pure C code.  
@@ -36,3 +36,4 @@ Use GCC:
 ```bash
 gcc main.c -o stl_generator -lm
 ./stl_generator
+
