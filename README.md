@@ -1,5 +1,5 @@
 # STL Shape Generator (C Project)
-![Screenshot]<img width="981" height="492" alt="Screenshot 2025-06-15 175910" src="https://github.com/user-attachments/assets/a40f3028-2536-450f-8a1f-4ea761aae2a6" />
+<img width="981" height="492" alt="Screenshot 2025-06-15 175910" src="https://github.com/user-attachments/assets/a40f3028-2536-450f-8a1f-4ea761aae2a6" />
 
 
 
